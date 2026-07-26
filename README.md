@@ -10,6 +10,8 @@ A self-designed 2-DOF five-bar linkage robotic arm, built as a full-stack roboti
 
 This isn't a simulation-only or tutorial-following project — every layer (mechanical, firmware, kinematics, planning, and the ros2_control integration) is custom-built for this specific arm's geometry and hardware.
 
+https://github.com/user-attachments/assets/8e163d44-fea4-4a2c-aa4e-ba844230bf9f
+
 ## Highlights
 
 - **Mechanical design:** Custom five-bar (parallel-linkage) arm designed in CAD from scratch — full STEP/STL source in [`cad/`](./cad)
